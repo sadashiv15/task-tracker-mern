@@ -51,6 +51,3 @@ The API will run at http://localhost:5000.3. Setup the FrontendOpen a second ter
 npm install
 npm run dev
 The app will run at http://localhost:5173.AuthorSadashiv Karhale – @sadashiv15
-After you click **Commit changes...**, you can run `git pull` in your VS Code terminal (`E:\task-tracker-mern`) to download the new `README.md` to your local folder as well.
-
-<FollowUp label="Want me to add a Screenshots or Live Demo section once you deploy it?" query="How do I deploy this MERN Task Tracker for free on Render and Vercel and add the live URL to README.md?" />
