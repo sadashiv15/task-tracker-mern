@@ -51,3 +51,30 @@ The API will run at http://localhost:5000.3. Setup the FrontendOpen a second ter
 npm install
 npm run dev
 The app will run at http://localhost:5173.AuthorSadashiv Karhale – @sadashiv15
+
+
+## AI Development Experience (Code0)
+
+I used the **Code0 VS Code Extension** throughout development to speed up scaffolding, debugging, and verification while reviewing and testing all code independently.
+
+1. **Backend API & Mongoose Schema Setup**
+   - **How Code0 helped:** Assisted in structuring the `Task` schema (`backend/models/Task.js`) with validation rules for `title`, `status`, and `priority`, and drafting the REST endpoints in `backend/routes/taskRoutes.js`.
+   - **What I verified:** Tested `POST`, `GET`, `PUT`, and `DELETE` endpoints directly against MongoDB Atlas and confirmed proper HTTP status codes and error handling for missing fields or invalid IDs.
+   - **Outcome:** Clean, modular Express API with reliable CRUD operations.
+
+2. **Search & Status Filtering**
+   - **How Code0 helped:** Suggested implementing backend query parameters (`?status=` and `?search=`) using Mongoose filters instead of filtering only on the client side.
+   - **What I verified:** Checked case-insensitive title searches and combined status + search queries in the browser to confirm accurate results from the database.
+   - **Outcome:** Faster, scalable filtering directly powered by MongoDB.
+
+3. **React Components & State Management**
+   - **How Code0 helped:** Helped scaffold `TaskForm.jsx` and `TaskList.jsx` and wire Axios calls in `App.jsx` to keep the UI synced with backend updates.
+   - **What I verified:** Manually tested adding a task, updating its status dropdown (`Todo` → `In Progress` → `Done`), deleting a task, and refreshing the page to confirm persistence.
+   - **Outcome:** Responsive, real-time task board with clean component separation.
+
+4. **Security & Repository Hygiene**
+   - **How Code0 helped:** Highlighted that the Vite-generated `frontend/.gitignore` did not cover the root `backend/.env` file or `backend/node_modules/`.
+   - **What I verified:** Created a root `.gitignore`, ran `git status` before committing, and confirmed no secrets or `node_modules/` were pushed to GitHub.
+   - **Outcome:** Secure public repository with clean documentation and setup instructions.
+
+
