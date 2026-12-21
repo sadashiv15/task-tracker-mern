@@ -177,10 +177,28 @@ button:hover {
   border-radius: 6px;
   margin-bottom: 1rem;
   font-size: 0.9rem;
+  border: 1px solid #fecaca;
 }
 
 .empty-state {
   text-align: center;
   color: #6b7280;
   padding: 2rem 0;
+}
+
+.loading-state {
+  color: #4b5563;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+button:disabled:hover {
+  background-color: #2563eb;
+}
+
+.btn-delete:disabled:hover {
+  background-color: #ef4444;
 }

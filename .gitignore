@@ -30,3 +30,10 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Code0 local project data
+.code0/
+
+# Demo video (large file)
+Demo/
+demo/
